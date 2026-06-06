@@ -1,0 +1,86 @@
+h1 {
+    text-align: center;
+    background-color: rgb(76, 202, 57);
+    border: 3px solid black;
+    width: 400px;
+}
+
+#Heading {
+    justify-content: center;
+    display: flex;
+    font-size: 18px;
+}
+
+#main {
+    display: flex;
+    justify-content: center;
+    align-items: centre;
+}
+body{
+    background: rgb(116, 165, 208);
+}
+.board {
+    height: 450px;
+    width: 450px;
+    border: 5px solid black;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    animation: appear 0.25s ease;
+    background-color: rgb(235, 159, 213);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+.cell {
+    border: 5px solid black;
+}
+
+.cell:hover {
+    /* background-color: #f0f0f0; */
+    background-color: rgb(236, 198, 226);
+    cursor: pointer;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play {
+    padding: 10px 56px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: rgb(215, 106, 106);
+    border: 3px solid black;
+}
+.pop {
+    animation: pop 0.2s ease;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.7);
+    }
+
+    80% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
